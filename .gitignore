@@ -1,0 +1,23 @@
+# MATLAB temporary & autosave files (keeps .m and .mat files)
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.slxc
+slprj/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS & Editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
